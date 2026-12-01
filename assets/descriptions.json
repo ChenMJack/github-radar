@@ -1,0 +1,737 @@
+{
+  "morluto/rea": {
+    "note": "用 AI 智能体对任意软件做逆向工程，从应用行为一路挖到原生代码。",
+    "scene": "适合想搞懂闭源软件原理、做安全分析或学习底层实现的人。",
+    "quick": ""
+  },
+  "openclaw/openclaw": {
+    "note": "能真正动手干活的 AI 助手，跨操作系统、跨平台运行。",
+    "scene": "想要一个不只是聊天、而是能执行任务的 AI 代理时可以用它。",
+    "quick": ""
+  },
+  "obra/superpowers": {
+    "note": "智能体技能框架 + 软件开发方法论，让 AI 编码更听话、更系统。",
+    "scene": "做 AI 辅助开发、想给编码智能体加「技能」的开发者。",
+    "quick": ""
+  },
+  "NousResearch/hermes-agent": {
+    "note": "会随你一起成长的 AI 智能体，强调长期协作与个性化。",
+    "scene": "想找能长期陪伴、逐步适应你工作习惯的 AI 助手。",
+    "quick": ""
+  },
+  "firecrawl/firecrawl": {
+    "note": "为 AI 智能体提供搜索、抓取、爬取能力的知识基础设施。",
+    "scene": "需要让 AI 读取网页、构建知识库或做 RAG 的开发者。",
+    "quick": ""
+  },
+  "n8n-io/n8n": {
+    "note": "公平代码的工作流自动化平台，原生支持 AI，可自托管。",
+    "scene": "想把各种服务串成自动化流程、又不依赖云服务的团队。",
+    "quick": ""
+  },
+  "Significant-Gravitas/AutoGPT": {
+    "note": "让 AI 人人可用的自主智能体平台，老牌开源 Agent 项目。",
+    "scene": "想了解自主智能体怎么工作、或搭建自己的自动化助手。",
+    "quick": ""
+  },
+  "f/prompts.chat": {
+    "note": "提示词分享、发现与收藏社区（原 Awesome ChatGPT Prompts）。",
+    "scene": "想快速找到好用提示词、或想系统学习提示词写法的人。",
+    "quick": ""
+  },
+  "AUTOMATIC1111/stable-diffusion-webui": {
+    "note": "最经典的 Stable Diffusion 网页界面，本地画图入门首选。",
+    "scene": "想在自己电脑上玩 AI 绘画、不花钱调用云服务的初学者。",
+    "quick": ""
+  },
+  "langgenius/dify": {
+    "note": "开源 LLM 应用开发平台，拖拽式搭 Agent 工作流和 RAG 管道。",
+    "scene": "想快速把大模型能力做成可用应用、又不想重复造轮子的开发者。",
+    "quick": ""
+  },
+  "open-webui/open-webui": {
+    "note": "好用的 AI 对话界面，支持 Ollama、OpenAI 等多种模型。",
+    "scene": "想要一个统一、美观的界面来管理多个大模型的用户。",
+    "quick": ""
+  },
+  "Snailclimb/JavaGuide": {
+    "note": "Java 面试与后端开发指南，覆盖基础、数据库、分布式、系统设计。",
+    "scene": "准备 Java 后端面试、或想系统补计算机基础的同学。",
+    "quick": ""
+  },
+  "affaan-m/ECC": {
+    "note": "智能体性能优化系统：技能、直觉与记忆管理机制。",
+    "scene": "做 AI 编码、想让智能体更聪明高效的开发者。",
+    "quick": ""
+  },
+  "DietrichGebert/ponytail": {
+    "note": "让 AI 智能体像「最懒的高级开发者」一样思考，少写废代码。",
+    "scene": "被 AI 生成的代码啰嗦困扰、想要更简洁产出的开发者。",
+    "quick": ""
+  },
+  "ohmyzsh/ohmyzsh": {
+    "note": "社区驱动的 zsh 配置框架，终端美化与效率神器。",
+    "scene": "每天用命令行、想让终端更好用更顺手的开发者。",
+    "quick": ""
+  },
+  "Graphify-Labs/graphify": {
+    "note": "把代码库、文档、SQL、配置、PDF 变成交互式图表。",
+    "scene": "想快速看懂陌生项目架构、或给人讲解代码库的人。",
+    "quick": ""
+  },
+  "stablyai/orca": {
+    "note": "用你自己的订阅额度运行一整支机器人集群。",
+    "scene": "手上有 AI 订阅、想让多个智能体并行干活的开发者。",
+    "quick": ""
+  },
+  "microsoft/terminal": {
+    "note": "微软新一代 Windows 终端，多标签、可定制、性能好。",
+    "scene": "Windows 用户想要一个现代化终端的标配选择。",
+    "quick": ""
+  },
+  "tt-a1i/archify": {
+    "note": "把任何想法、计划或代码库变成交互式图表或一页纸。",
+    "scene": "需要快速梳理思路、做可视化表达的人。",
+    "quick": ""
+  },
+  "puppeteer/puppeteer": {
+    "note": "Chrome/Firefox 的 JavaScript 自动化控制库。",
+    "scene": "做网页自动化测试、爬虫或自动截图的开发者。",
+    "quick": ""
+  },
+  "OpenHands/OpenHands": {
+    "note": "AI 驱动的软件开发智能体，能改代码、跑命令。",
+    "scene": "想把 AI 变成真正的编程搭档、自动完成开发任务。",
+    "quick": ""
+  },
+  "Ebony-Vinyl/dsh-our-free-model": {
+    "note": "dsh 插件：免登录、免 API Key 使用多种主流大模型。",
+    "scene": "想零门槛体验多个大模型、又不想注册账号的用户。",
+    "quick": ""
+  },
+  "rtk-ai/rtk": {
+    "note": "CLI 代理，把常见开发任务的大模型 token 消耗降低 60-90%。",
+    "scene": "高频用 AI 编码、想省 token 成本的开发者。",
+    "quick": ""
+  },
+  "jesseduffield/lazygit": {
+    "note": "终端里的 Git 图形界面，键盘操作快。",
+    "scene": "不想记复杂 git 命令、又想留在终端里的开发者。",
+    "quick": ""
+  },
+  "donnemartin/system-design-primer": {
+    "note": "大规模系统设计学习指南，系统设计面试经典。",
+    "scene": "准备系统设计面试、或想搞懂大型架构怎么设计的人。",
+    "quick": ""
+  },
+  "VoltAgent/awesome-design-md": {
+    "note": "主流品牌设计系统的 DESIGN.md 文件分析合集。",
+    "scene": "做设计系统、想参考大厂规范的前端和设计师。",
+    "quick": ""
+  },
+  "Leonxlnx/taste-skill": {
+    "note": "给编码智能体「审美」的技能：艺术指导、参考素材等。",
+    "scene": "想让 AI 生成的界面更好看、更有品味的开发者。",
+    "quick": ""
+  },
+  "mui/material-ui": {
+    "note": "Material UI：完整的 React 组件库，遵循 Google Material Design。",
+    "scene": "用 React 快速搭后台或产品界面、要开箱即用的团队。",
+    "quick": ""
+  },
+  "DavidHDev/react-bits": {
+    "note": "最大的开源动画与交互式 React 组件库。",
+    "scene": "想给网站加炫酷动效、又不想自己从头写的前端。",
+    "quick": ""
+  },
+  "ionic-team/ionic-framework": {
+    "note": "跨平台 UI 工具包，一套代码做 iOS、Android、Web。",
+    "scene": "想用 Web 技术做移动 App 的开发者。",
+    "quick": ""
+  },
+  "Semantic-Org/Semantic-UI": {
+    "note": "基于语义化原则的 UI 组件框架。",
+    "scene": "喜欢语义化写法、想快速搭漂亮界面的前端。",
+    "quick": ""
+  },
+  "gradio-app/gradio": {
+    "note": "用 Python 几行代码构建并分享机器学习应用界面。",
+    "scene": "做 AI 模型、想快速给人演示效果的开发者和研究者。",
+    "quick": ""
+  },
+  "saadeghi/daisyui": {
+    "note": "最流行的 Tailwind CSS 免费开源组件库。",
+    "scene": "用 Tailwind 开发、想要现成组件但不想被框架绑死的人。",
+    "quick": ""
+  },
+  "vuetifyjs/vuetify": {
+    "note": "功能完整的 Vue 组件框架，Material Design 风格。",
+    "scene": "用 Vue 开发、需要成套 UI 组件的项目。",
+    "quick": ""
+  },
+  "chakra-ui/chakra-ui": {
+    "note": "快速构建 SaaS 产品的组件系统，易用性优先。",
+    "scene": "用 React 做 SaaS、想快速出活的团队。",
+    "quick": ""
+  },
+  "onlook-dev/onlook": {
+    "note": "面向设计师的开源 AI 设计工具，可视化改代码。",
+    "scene": "设计师想直接参与前端开发、或想所见即所得改界面。",
+    "quick": ""
+  },
+  "supabase/supabase": {
+    "note": "基于 Postgres 的开源后端平台，数据库、认证、存储一体化。",
+    "scene": "想快速搭后端、又想掌握自己数据的全栈开发者。",
+    "quick": ""
+  },
+  "d3/d3": {
+    "note": "用 SVG、Canvas、HTML 做数据可视化的 JavaScript 库。",
+    "scene": "想做高度定制的数据图表、不满足于现成图表库的人。",
+    "quick": ""
+  },
+  "netdata/netdata": {
+    "note": "全栈可观测性：指标、日志、链路、拓扑一站式监控。",
+    "scene": "需要实时监控服务器和应用状态的运维开发者。",
+    "quick": ""
+  },
+  "Asabeneh/30-Days-Of-Python": {
+    "note": "30 天 Python 编程挑战，循序渐进的入门教程。",
+    "scene": "零基础学 Python、想要有节奏练习的新手。",
+    "quick": ""
+  },
+  "grafana/grafana": {
+    "note": "开源可观测性与数据可视化平台，面板生态丰富。",
+    "scene": "想把各种数据源做成统一监控大屏的团队。",
+    "quick": ""
+  },
+  "redis/redis": {
+    "note": "内存数据结构存储，实时应用的核心组件。",
+    "scene": "做缓存、排行榜、消息队列等高性能场景的后端。",
+    "quick": ""
+  },
+  "apache/superset": {
+    "note": "Apache 开源的数据可视化与探索平台。",
+    "scene": "想给团队搭一个 BI 看板、又不想买商业产品的公司。",
+    "quick": ""
+  },
+  "cathrynlavery/diagram-design": {
+    "note": "为 AI 编码助手设计的图表绘制规范与模板。",
+    "scene": "想让 AI 画出专业、统一风格架构图的人。",
+    "quick": ""
+  },
+  "apache/echarts": {
+    "note": "功能强大的交互式图表库，开箱即用。",
+    "scene": "做数据大屏、需要丰富图表类型的前端开发者。",
+    "quick": ""
+  },
+  "meilisearch/meilisearch": {
+    "note": "极速搜索引擎 API，支持 AI 混合搜索。",
+    "scene": "想给应用加全文搜索、又嫌 Elasticsearch 太重的人。",
+    "quick": ""
+  },
+  "etcd-io/etcd": {
+    "note": "分布式可靠键值存储，云原生系统的关键组件。",
+    "scene": "做分布式系统、需要配置中心或服务发现的工程师。",
+    "quick": ""
+  },
+  "dbeaver/dbeaver": {
+    "note": "免费通用的数据库工具与 SQL 客户端，支持主流数据库。",
+    "scene": "日常要连各种数据库、想要一个统一工具的开发者。",
+    "quick": ""
+  },
+  "awesome-selfhosted/awesome-selfhosted": {
+    "note": "可自托管的自由软件与服务清单，自托管玩家宝典。",
+    "scene": "想把自己的数据和服务搬回自己服务器的人。",
+    "quick": ""
+  },
+  "trimstray/the-book-of-secret-knowledge": {
+    "note": "运维利器合集：清单、手册、速查表、技巧与资源。",
+    "scene": "想积累运维和系统管理“葵花宝典”的工程师。",
+    "quick": ""
+  },
+  "immich-app/immich": {
+    "note": "高性能自托管照片与视频管理服务，Google Photos 替代品。",
+    "scene": "想自己掌控照片隐私、搭建家庭相册的人。",
+    "quick": ""
+  },
+  "Stirling-Tools/Stirling-PDF": {
+    "note": "设备上本地运行的 PDF 全能处理工具。",
+    "scene": "需要合并、拆分、压缩 PDF，又不想上传隐私文件的人。",
+    "quick": ""
+  },
+  "louislam/uptime-kuma": {
+    "note": "美观易用的自托管服务监控工具。",
+    "scene": "想监控自己网站和服务是否在线的运维和用户。",
+    "quick": ""
+  },
+  "bregman-arie/devops-exercises": {
+    "note": "DevOps 练习题库，覆盖 Linux、Jenkins、AWS、K8s 等。",
+    "scene": "准备 DevOps 面试、或想系统练习运维技能的人。",
+    "quick": ""
+  },
+  "unslothai/unsloth": {
+    "note": "本地运行和训练大模型的 UI，支持 GGUF、MLX 等格式。",
+    "scene": "想在自己机器上微调或运行大模型的爱好者。",
+    "quick": ""
+  },
+  "binhnguyennus/awesome-scalability": {
+    "note": "大规模、可靠、高性能系统的架构模式清单。",
+    "scene": "想学习大型系统怎么扩展、怎么抗高并发的工程师。",
+    "quick": ""
+  },
+  "nektos/act": {
+    "note": "在本地运行 GitHub Actions，不用推代码到云端。",
+    "scene": "想本地调试 CI 流程、节省云端运行时间的开发者。",
+    "quick": ""
+  },
+  "Hack-with-Github/Awesome-Hacking": {
+    "note": "黑客与渗透测试资源合集，安全学习资料库。",
+    "scene": "想系统学习网络安全的学生和安全从业者。",
+    "quick": ""
+  },
+  "Developer-Y/cs-video-courses": {
+    "note": "计算机科学视频公开课清单。",
+    "scene": "想通过视频系统自学 CS 基础的学生。",
+    "quick": ""
+  },
+  "swisskyrepo/PayloadsAllTheThings": {
+    "note": "Web 安全测试 payload 与绕过技巧大全。",
+    "scene": "做渗透测试、Web 安全测试的安全工程师。",
+    "quick": ""
+  },
+  "caddyserver/caddy": {
+    "note": "自动 HTTPS 的现代 Web 服务器，配置极简。",
+    "scene": "想快速搭一个安全 Web 服务、又嫌 Nginx 配置麻烦的人。",
+    "quick": ""
+  },
+  "usestrix/strix": {
+    "note": "开源 AI 渗透测试工具，自动发现并修复应用漏洞。",
+    "scene": "想用 AI 自动做安全测试的开发和安全团队。",
+    "quick": ""
+  },
+  "KeygraphHQ/shannon": {
+    "note": "面向 Web 应用和 API 的 AI 渗透测试工具。",
+    "scene": "想自动发现 Web 漏洞、提升应用安全性的团队。",
+    "quick": ""
+  },
+  "x64dbg/x64dbg": {
+    "note": "Windows 平台开源用户态调试器，逆向工程常用。",
+    "scene": "做软件逆向、二进制分析的安全研究员。",
+    "quick": ""
+  },
+  "mitmproxy/mitmproxy": {
+    "note": "交互式 HTTPS 中间人代理，调试和分析网络流量。",
+    "scene": "想抓包、调试 API、分析网络请求开发者。",
+    "quick": ""
+  },
+  "GyulyVGC/sniffnet": {
+    "note": "图形化监控电脑网络流量的工具。",
+    "scene": "想知道电脑在和谁通信、监控网络流量的普通用户。",
+    "quick": ""
+  },
+  "aquasecurity/trivy": {
+    "note": "扫描容器漏洞、配置错误、密钥泄露和 SBOM。",
+    "scene": "用容器部署、想守住供应链安全的运维和开发者。",
+    "quick": ""
+  },
+  "excalidraw/excalidraw": {
+    "note": "手绘风格的虚拟白板，随手画流程图和草图。",
+    "scene": "想快速画示意图、又不想被复杂设计工具束缚的人。",
+    "quick": ""
+  },
+  "AppFlowy-IO/AppFlowy": {
+    "note": "开源 AI 知识库与团队协作工具，Notion 替代品。",
+    "scene": "想自己掌控笔记数据、搭建团队知识库的用户。",
+    "quick": ""
+  },
+  "usememos/memos": {
+    "note": "轻量、自托管的笔记应用，记录碎片想法。",
+    "scene": "想快速记笔记、又注重隐私和简洁的人。",
+    "quick": ""
+  },
+  "ayghri/i-have-adhd": {
+    "note": "让编码智能体别把答案埋在长篇大论里的技能。",
+    "scene": "被 AI 啰嗦回复困扰、想直截了当拿到答案的开发者。",
+    "quick": ""
+  },
+  "laurent22/joplin": {
+    "note": "隐私优先的笔记应用，支持多端同步。",
+    "scene": "想要开源、可同步、跨平台的笔记工具的用户。",
+    "quick": ""
+  },
+  "siyuan-note/siyuan": {
+    "note": "隐私优先、自托管的知识工作空间，块编辑器。",
+    "scene": "做深度知识管理、想完全掌控数据的笔记重度用户。",
+    "quick": ""
+  },
+  "files-community/Files": {
+    "note": "现代化 Windows 文件管理器，多标签、功能丰富。",
+    "scene": "嫌系统自带资源管理器难用的 Windows 用户。",
+    "quick": ""
+  },
+  "logseq/logseq": {
+    "note": "隐私优先的开源知识管理与协作平台，大纲式笔记。",
+    "scene": "用大纲和双向链接做知识管理的人。",
+    "quick": ""
+  },
+  "sxyazi/yazi": {
+    "note": "Rust 编写的极速终端文件管理器，异步架构。",
+    "scene": "喜欢留在终端、追求极致速度的效率爱好者。",
+    "quick": ""
+  },
+  "mrdoob/three.js": {
+    "note": "最流行的 JavaScript 3D 库，网页三维开发基石。",
+    "scene": "想在网页里做 3D 效果、数据可视化的前端。",
+    "quick": ""
+  },
+  "OpenMontageInc/OpenMontage": {
+    "note": "开源智能体视频制作系统，自动化视频生产。",
+    "scene": "想批量制作视频、或用 AI 辅助剪辑的创作者。",
+    "quick": ""
+  },
+  "mudler/LocalAI": {
+    "note": "本地运行的开源 AI 引擎，支持语言、视觉、语音模型。",
+    "scene": "想完全在本地跑各类大模型、不依赖云端的人。",
+    "quick": ""
+  },
+  "khoj-ai/khoj": {
+    "note": "可自托管的 AI 第二大脑，从网页和笔记里找答案。",
+    "scene": "想让 AI 基于自己的资料回答问题的人。",
+    "quick": ""
+  },
+  "FreeCAD/FreeCAD": {
+    "note": "免费开源跨平台 3D CAD 建模软件。",
+    "scene": "做 3D 建模、机械设计、又不想买商业软件的人。",
+    "quick": ""
+  },
+  "huggingface/diffusers": {
+    "note": "Hugging Face 扩散模型库，图像、视频生成。",
+    "scene": "做 AI 生成内容、想快速调用主流扩散模型的研究者。",
+    "quick": ""
+  },
+  "pmndrs/react-three-fiber": {
+    "note": "Three.js 的 React 渲染器，用组件方式写 3D。",
+    "scene": "熟悉 React、想在网页里做 3D 应用的开发者。",
+    "quick": ""
+  },
+  "op7418/guizang-ppt-skill": {
+    "note": "生成精美 HTML 幻灯片的 AI 智能体技能。",
+    "scene": "想让 AI 帮自己做高颜值演示文稿的人。",
+    "quick": ""
+  },
+  "ATH-MaaS/Pixelle-Video": {
+    "note": "AI 全自动短视频引擎。",
+    "scene": "想批量自动生成短视频的内容创作者。",
+    "quick": ""
+  },
+  "codecrafters-io/build-your-own-x": {
+    "note": "从零手写经典技术（数据库、编译器、Git 等）的学习清单。",
+    "scene": "想真正吃透技术原理、通过造轮子学习的人。",
+    "quick": ""
+  },
+  "sindresorhus/awesome": {
+    "note": "各领域 Awesome 清单的总索引，开源世界导航。",
+    "scene": "想按主题找到优质资源、快速进入新领域的人。",
+    "quick": ""
+  },
+  "vinta/awesome-python": {
+    "note": "Python 工具精选清单，回答「我想做 X 用什么库」。",
+    "scene": "Python 开发者想找某个领域好用的库时必看。",
+    "quick": ""
+  },
+  "practical-tutorials/project-based-learning": {
+    "note": "通过做项目来学习的教程清单。",
+    "scene": "不喜欢干看教程、想边做边学编程的人。",
+    "quick": ""
+  },
+  "ossu/computer-science": {
+    "note": "免费自学计算机科学的完整课程路径。",
+    "scene": "想系统自学 CS、又不想花钱报班的学生。",
+    "quick": ""
+  },
+  "avelino/awesome-go": {
+    "note": "Go 语言框架、库和软件精选清单。",
+    "scene": "Go 开发者想找靠谱库和学习资源时参考。",
+    "quick": ""
+  },
+  "ripienaar/free-for-dev": {
+    "note": "对开发者免费或有免费额度的 SaaS/PaaS/IaaS 清单。",
+    "scene": "想省钱、找免费云平台和开发工具的人。",
+    "quick": ""
+  },
+  "Chalarangelo/30-seconds-of-code": {
+    "note": "短小实用的编程技巧和代码片段合集。",
+    "scene": "想利用碎片时间学编程小技巧的开发者。",
+    "quick": ""
+  },
+  "mattpocock/skills": {
+    "note": "工程师要用的 Agent 技能集，直接取自作者的 .agents 目录。",
+    "scene": "想给自己的编码 Agent 加实战技能时抄这套。",
+    "quick": ""
+  },
+  "deepseek-ai/deepseek-harness": {
+    "note": "DeepSeek 的 Agent 运行框架，一切皆插件。",
+    "scene": "想按插件方式扩展 Agent 能力时看它。",
+    "quick": ""
+  },
+  "multica-ai/andrej-karpathy-skills": {
+    "note": "一份 CLAUDE.md，按 Karpathy 总结的 LLM 编码坑来纠正 Claude Code 的行为。",
+    "scene": "觉得 Agent 老犯同类错误，可以用它当约束模板。",
+    "quick": ""
+  },
+  "ultraworkers/claw-code": {
+    "note": "用 Rust 写的博物馆展项，全程由 Agent 自己开发维护。",
+    "scene": "看「无人干预开发」能做到什么程度。",
+    "quick": ""
+  },
+  "garrytan/gstack": {
+    "note": "让 Agent 写的代码敢上线：评审、QA、危险命令拦截，PR 自带证据。",
+    "scene": "团队开始大量用 Agent 写码时用它兜底。",
+    "quick": ""
+  },
+  "JuliusBrussee/caveman": {
+    "note": "给编码 Agent 省 token 的本地代理：回答更短，原始输出仍可还原。",
+    "scene": "上下文和账单都吃紧时的省钱手段。",
+    "quick": ""
+  },
+  "addyosmani/agent-skills": {
+    "note": "面向 AI 编码 Agent 的生产级工程技能集。",
+    "scene": "想让 Agent 按成熟工程规范干活时用。",
+    "quick": ""
+  },
+  "debpalash/VoiceStudio": {
+    "note": "完全本地的开源 ElevenLabs 替代：声音克隆、配音、转写，支持 646 种语言。",
+    "scene": "要配音又不想把声音传到云上。",
+    "quick": ""
+  },
+  "paperclipai/paperclip": {
+    "note": "管理团队里那堆 Agent 的开源工作台。",
+    "scene": "Agent 变多以后需要一个地方看它们在干什么。",
+    "quick": ""
+  },
+  "Panniantong/Agent-Reach": {
+    "note": "给 Agent 一双上网的眼睛：一个 CLI 读推特、Reddit、YouTube、B 站、小红书，不用 API 费。",
+    "scene": "想让 Agent 自己上网找素材、看舆情。",
+    "quick": ""
+  },
+  "nexu-io/open-design": {
+    "note": "本地优先的协作式 AI 设计工作台：原型、动效、网页、App、演示一次搞定。",
+    "scene": "设计和 Agent 一起改稿的场景。",
+    "quick": ""
+  },
+  "karpathy/autoresearch": {
+    "note": "让 Agent 自己在单卡上跑 nanochat 训练实验。",
+    "scene": "想复现「Agent 做科研」的玩法。",
+    "quick": ""
+  },
+  "odysseus-dev/odysseus": {
+    "note": "自托管的 AI 工作区。",
+    "scene": "不想把工作流放在别人云上。",
+    "quick": ""
+  },
+  "Egonex-AI/Understand-Anything": {
+    "note": "把任意代码变成可交互的知识图谱，能搜能问。",
+    "scene": "接手陌生代码库时先看图谱。",
+    "quick": ""
+  },
+  "heygen-com/hyperframes": {
+    "note": "开源 AI 视频编辑器：写 HTML，渲染成 MP4。",
+    "scene": "要批量出视频又不想学剪辑软件。",
+    "quick": ""
+  },
+  "libracoder/kiri": {
+    "note": "轻量容器运行时，跨三平台，自带 Ngrok 替代。",
+    "scene": "本地跑容器、又要临时对外暴露端口。",
+    "quick": ""
+  },
+  "Marvisak/VIctory": {
+    "note": "在 PC 上跑 GTA VI 的实验性尝试。",
+    "scene": "纯好奇 GTA VI 的 PC 兼容进展。",
+    "quick": ""
+  },
+  "janestreet/agent_skills": {
+    "note": "Jane Street 放出的 Agent 技能集。",
+    "scene": "想看量化公司怎么组织 Agent 指令。",
+    "quick": ""
+  },
+  "Minireel/HGhub": {
+    "note": "可装插件的媒体播放器。",
+    "scene": "想要一个能扩展的本地播放器。",
+    "quick": ""
+  },
+  "erkamyaman/rust-anything": {
+    "note": "把应用一点点改写成 Rust，每一步都和原版对拍。",
+    "scene": "渐进式重写、又怕改坏逻辑。",
+    "quick": ""
+  },
+  "trustno1-coder/VIctory-NVIDIA": {
+    "note": "VIctory 的 N 卡调优分支：让 Xbox Series 游戏在 RTX 上跑起来。",
+    "scene": "有 N 卡又想折腾主机游戏兼容层。",
+    "quick": ""
+  },
+  "ersinkoc/phonebox": {
+    "note": "把旧安卓手机变成桌面控制面板，上百个小组件，免云可用。",
+    "scene": "手上有闲置安卓机想废物利用。",
+    "quick": ""
+  },
+  "huami1314/GestaltX": {
+    "note": "iOS 27 的 MobileGestalt 编辑器：改区域码、套设备预设、做备份。",
+    "scene": "折腾 iOS 设备标识的研究者。",
+    "quick": ""
+  },
+  "xcl-dev/xcl": {
+    "note": "Windows 上的 Xbox Series 兼容层：跑主机代码、重编译着色器。",
+    "scene": "关心主机游戏在 PC 上的兼容方案。",
+    "quick": ""
+  },
+  "4lwayz/portwatch-vi": {
+    "note": "每天追踪「GTA VI 现在能在 PC 上跑了吗」。",
+    "scene": "想盯着 GTA VI 的 PC 移植进度。",
+    "quick": ""
+  },
+  "KKKKhazix/agent-autoloop": {
+    "note": "让命令行 Agent 在后台自己接活跟进，拿不准才发卡片问你。",
+    "scene": "想放手让 Agent 长跑任务。",
+    "quick": ""
+  },
+  "Hut-hzf/ung220z-tool": {
+    "note": "光猫/路由器一键取回管理密码的工具，多厂商适配，仅限自有设备自查。",
+    "scene": "忘了自家宽带管理密码时救急。",
+    "quick": ""
+  },
+  "XinaTian/MROffice": {
+    "note": "最接近 MS Office 的开源 AI 办公套件：文档、表格、演示、PDF 都在浏览器里，还能被 Agent 直接编辑。",
+    "scene": "想自建办公套件或给 Agent 一套文档能力。",
+    "quick": ""
+  },
+  "mromidev/claude-animated-shorts": {
+    "note": "Claude 技能：用 three.js + Remotion 生成动画短片。",
+    "scene": "做短视频内容、想流水线出片。",
+    "quick": ""
+  },
+  "simplexai-labs/linger": {
+    "note": "完全跑在本地电脑上的个人 Agent，主打摆脱大厂云。",
+    "scene": "在意隐私、想全本地跑 Agent。",
+    "quick": ""
+  },
+  "deepseek-ai/chat-demo": {
+    "note": "DeepSeek 官方的聊天示例。",
+    "scene": "想接 DeepSeek 模型做个小 demo。",
+    "quick": ""
+  },
+  "expo/exact": {
+    "note": "Rust 写的 Agent 原生应用框架，一套代码上全平台。",
+    "scene": "要跨平台又嫌弃 Web 方案性能。",
+    "quick": ""
+  },
+  "EL4CTEO/fast-anything": {
+    "note": "别整体重写，只把最慢的 5% 移植成 Rust，并用对拍证明行为一致。",
+    "scene": "性能优化不想推倒重来。",
+    "quick": ""
+  },
+  "pithings/unkernel": {
+    "note": "把真正的 Linux 内核编译成 WebAssembly，一秒内进 shell。",
+    "scene": "想研究内核在浏览器里跑。",
+    "quick": ""
+  },
+  "AFK-surf/xnulinux": {
+    "note": "把 XNU 做成 Linux 内核模块，在 arm64 Linux 上跑 macOS 人格。",
+    "scene": "对内核层兼容黑魔法感兴趣。",
+    "quick": ""
+  },
+  "Eynnzerr/TelemetryCleaner": {
+    "note": "免 Root 清理国产安卓预装的数据采集模块（基于 Shizuku）。",
+    "scene": "想清掉手机里预装的统计上报。",
+    "quick": ""
+  },
+  "alesha-pro/llm.asm": {
+    "note": "纯汇编实现的 Qwen3 推理、裸机 OS 和 GPT 训练器，零依赖。",
+    "scene": "想看看极端极简能压到多小。",
+    "quick": ""
+  },
+  "Reukix/Reloc": {
+    "note": "iOS 外设级定位模拟器（iAP2 / MFi-v3 / NMEA）。",
+    "scene": "做 iOS 定位相关测试。",
+    "quick": ""
+  },
+  "nexu-io/opengame": {
+    "note": "AI 做游戏的「超级制作人」：Unity/Unreal 工作流，一键发布小游戏和试玩广告。",
+    "scene": "想用 Agent 从零做出能上线的小游戏。",
+    "quick": ""
+  },
+  "fxceless/victory-fork": {
+    "note": "VIctory 的分支：让某款 Xbox Series 游戏在 Windows 上跑起来。",
+    "scene": "关注主机游戏 PC 兼容的实验分支。",
+    "quick": ""
+  },
+  "gary23w/f-ck_data_brokers": {
+    "note": "自动向数据经纪商发退出与删除请求的 Python 脚本。",
+    "scene": "想减少自己在数据黑市上的曝光。",
+    "quick": ""
+  },
+  "readmet3xt-lab/foxhound": {
+    "note": "给了 N 卡加 DLSS 的 Xbox 兼容层分支。",
+    "scene": "想在 PC 上跑主机游戏并开 DLSS。",
+    "quick": ""
+  },
+  "ZigZagBoi1/ScarlettPort": {
+    "note": "把某款 Xbox Series 游戏的 x64 代码原生移植到 PC。",
+    "scene": "看主机游戏原生移植怎么做的。",
+    "quick": ""
+  },
+  "sol1560/Captae": {
+    "note": "本地媒体下载与库管理，附浏览器插件和给 AI 用的 MCP 服务。",
+    "scene": "想把下载、整理、Agent 串成一条线。",
+    "quick": ""
+  },
+  "beautifulrem/tdl-next": {
+    "note": "Rust 写的 Telegram 下载上传导出工具，带全屏 TUI。",
+    "scene": "要批量搬 Telegram 里的文件。",
+    "quick": ""
+  },
+  "lsernau/grh-lean": {
+    "note": "广义黎曼假设的 Lean 4 短证明。",
+    "scene": "对形式化数学和黎曼猜想感兴趣。",
+    "quick": ""
+  },
+  "public-apis/public-apis": {
+    "note": "免费 API 大全，一份清单看尽公共接口。",
+    "scene": "做原型时先来这里找现成数据源。",
+    "quick": ""
+  },
+  "freeCodeCamp/freeCodeCamp": {
+    "note": "freeCodeCamp 的开源代码库与课程，免费学编程。",
+    "scene": "想系统自学编程又不想付费。",
+    "quick": ""
+  },
+  "EbookFoundation/free-programming-books": {
+    "note": "免费编程书籍清单。",
+    "scene": "想找免费电子书自学。",
+    "quick": ""
+  },
+  "nilbuild/developer-roadmap": {
+    "note": "交互式开发者学习路线图。",
+    "scene": "不知道下一步该学什么时照着走。",
+    "quick": ""
+  },
+  "torvalds/linux": {
+    "note": "Linux 内核源码树。",
+    "scene": "要读内核源码或做驱动开发。",
+    "quick": ""
+  },
+  "react/react": {
+    "note": "构建 Web 与原生界面的 React 库。",
+    "scene": "前端主流选型，不用多介绍。",
+    "quick": ""
+  },
+  "anomalyco/opencode": {
+    "note": "开源编码 Agent。",
+    "scene": "想自建或用开源的编码 Agent。",
+    "quick": ""
+  },
+  "yt-dlp/yt-dlp": {
+    "note": "功能最全的命令行音视频下载器。",
+    "scene": "要批量下载视频音频。",
+    "quick": ""
+  }
+}
