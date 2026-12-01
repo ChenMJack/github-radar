@@ -28,6 +28,16 @@ agent_created: true
 - 历史快照：`assets/history/<YYYY-MM-DD>.json`（算「飙升」榜用，保留 14 天）
 - Python：纯标准库实现，3.8+ 任意版本可用；`start.bat` 会依次尝试 `python` / `py -3` / 常见安装路径
 
+## 版本与分发
+
+本目录同时是一个 git 仓库，远端 `https://github.com/ChenMJack/github-radar.git`（分支 `main`）。**它就是唯一真源**：
+
+- 改完技能要提交：`git add -A && git commit -m "说明" && git push`（本地改动只在提交后才算数）。
+- 换电脑：`git clone https://github.com/ChenMJack/github-radar.git "%USERPROFILE%\.workbuddy\skills\github-radar"`，然后双击 `start.bat`。（Claude Code 换成 `\.claude\skills\`）
+- 更新：在仓库目录 `git pull`，再重启服务。
+- `assets/config.json`、`raw/`、`history/`、`backup/`、`dist/` 都在 `.gitignore` 里，属于某台机器自己的状态，不要提交。
+- 打包给朋友：`python scripts/package.py`。
+
 ## 本地服务（看板后端）
 
 看板上的按钮走这些接口，`server.py` 全部实现：
