@@ -22,7 +22,7 @@ DIST = os.path.join(SKILL_DIR, "dist")
 # 整目录带走的
 INCLUDE_DIRS = ["scripts", "references", "assets"]
 # 单文件带走的
-INCLUDE_FILES = ["SKILL.md", "start.bat", "stop.bat"]
+INCLUDE_FILES = ["SKILL.md", "README.md", "LICENSE", "start.bat", "stop.bat"]
 # assets 下只留这三个（数据 + 介绍 + 看板）
 ASSET_KEEP = {"repos.json", "descriptions.json", "radar-dashboard.html"}
 # 任何层级都跳过

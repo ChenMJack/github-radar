@@ -1,6 +1,13 @@
 # GitHub 开源雷达 · GitHub Radar
 
+[![license](https://img.shields.io/badge/license-MIT-f4c430)](LICENSE)
+[![python](https://img.shields.io/badge/python-3.8%2B-3776ab)](https://www.python.org/)
+[![platform](https://img.shields.io/badge/platform-Windows-4493F8)](#)
+[![deps](https://img.shields.io/badge/dependencies-zero-brightgreen)](#)
+
 一个跑在自己电脑上的小工具 + 一个 AI 技能包：逛 GitHub 热门项目、一键 clone 到本地、让 AI 读代码给你讲。
+
+![看板首页](docs/screenshot-main.png)
 
 - **6 个榜单**：总榜（9 类用途）、年度热门、本月热门、本周热门、近期活跃、飙升（两次快照的 star 增量）
 - **一键拉到本地**：选项目 → 部署到本地 → 存到你自己指定的文件夹
@@ -10,6 +17,15 @@
 - **自己判断网络**：拉取前自检 GitHub 是否可达，连不上会直说「先开加速器」，不会让你干等
 
 > 数据来自 GitHub 公开 API，全部本地运行，不上传任何东西。
+> 纯 Python 标准库，零第三方依赖；不需要数据库、不需要 Node、不需要 Docker。
+
+<details>
+<summary>点开看「时间维度榜单」长什么样</summary>
+
+![本周热门](docs/screenshot-boards.png)
+
+</details>
+
 
 ---
 
@@ -193,4 +209,6 @@ github-radar/
 
 ## 许可
 
-仅供个人学习与自用。数据来自 GitHub 公开 API，请遵守 GitHub 服务条款与各开源项目的许可证。
+[MIT](LICENSE) —— 随便用、随便改、随便分发，保留版权声明即可。
+
+榜单数据来自 GitHub 公开 API，仅作索引与导航之用；被收录的项目归其各自作者所有，遵循各自许可证。请遵守 GitHub 服务条款。
